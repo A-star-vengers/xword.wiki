@@ -23,7 +23,7 @@ Collaborators:    Puzzle (attribute/component of)
 
 ===Card 3===
 <pre>
-Class:            Ratings (one per puzzle)
+Class:            Ratings
 Responsibilities: Track ratings (number, user) pairs, maybe time of rating
                   Display
                   Compute statistics of ('highly rated by your friends', etc.)
