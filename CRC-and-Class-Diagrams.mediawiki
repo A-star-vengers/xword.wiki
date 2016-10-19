@@ -1,0 +1,77 @@
+==CRC Cards==
+
+===Card 1===
+<pre>
+Class:            Puzzle (board augmented with rating, ranking, others) 
+Responsibilities: Be rated
+                  Display ratings
+                  Display rankings
+Collaborators:    Board (contains)
+                  Ratings (contains)
+                  Rankings (contains)
+</pre>
+
+===Card 2===
+<pre>
+Class:            Board (main data structure of project)
+Responsibilities: Construct (from database of questions) 
+                  Data: identifier, questions, spatial arrangement of questions
+Collaborators:    Puzzle (attribute/component of)
+                  Question (assembled from)
+                  User (created by)
+</pre>
+
+===Card 3===
+<pre>
+Class:            Ratings (one per puzzle)
+Responsibilities: Track ratings (number, user) pairs, maybe time of rating
+                  Display
+                  Compute statistics of ('highly rated by your friends', etc.)
+Collaborators:    Puzzle (attribute of)
+                  User (each rating associated with)
+</pre>
+
+===Card 4===
+<pre>
+Class:            Rankings (one per puzzle)
+Responsibilities: Add a time
+                  Display 
+                  Compute statistics of ('recent top times', etc.)
+Collaborators:    Puzzle (attribute of)
+                  User (ranks users) 
+</pre>
+
+===Card 5===
+<pre>
+Class:            User 
+Responsibilities: Authenticate
+                  Rate board
+                  Board times 
+                  Display (possibly render a page for each player)
+                  Other history or state (e.g., friends, subscribed feeds)
+Collaborators:    Puzzle (interacts with)
+                  Game (plays) 
+                  Ratings (submits ratings)
+                  Rankings (is ranked)
+</pre>
+
+===Card 6===
+<pre>
+Class:            Game
+Responsibility:   Interact with user
+                  Hold and update game state (timer, what has been completed, etc.)
+                  Update ranking on completion 
+Collaborators:    Board (built atop)
+                  User (main interaction of app)
+</pre>
+
+===Card 7===
+<pre>
+Class:            Question 
+Responsibilities: (Hint, Answer)
+                  Difficulty
+                  Tags
+                  Submitter
+Collaborators:    Board (component of)
+                  User (submitter)
+</pre>
