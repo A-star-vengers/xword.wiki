@@ -44,7 +44,7 @@ Collaborators:    Puzzle (attribute of)
 ===Card 5===
 <pre>
 Class:            User 
-Responsibilities: Authenticate
+Responsibilities: Initiates and completes crossword puzzle game
                   Rate board
                   Board times 
                   Display (possibly render a page for each player)
@@ -74,4 +74,22 @@ Responsibilities: (Hint, Answer)
                   Submitter
 Collaborators:    Board (component of)
                   User (submitter)
+</pre>
+
+===Card 8===
+<pre>
+Class:            Puzzle Browser
+Responsibilities: Display Created Puzzles
+                  Display Puzzle Ratings
+Collaborators:    Puzzle (Displayed)
+                  User (Viewer)
+</pre>
+
+===Card 9===
+<pre>
+Class:            Puzzle Creator
+Responsibilities: Provides interface for user to create puzzle
+Collaborators:    User (creates the puzzle)
+                  Puzzle (Is created by Puzzle Creator)
+                  Question (User selects/creates to construct puzzle)
 </pre>
