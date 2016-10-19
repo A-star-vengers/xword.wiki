@@ -47,8 +47,6 @@ Class:            User
 Responsibilities: Initiates and completes crossword puzzle game
                   Rate board
                   Board times 
-                  Display (possibly render a page for each player)
-                  Other history or state (e.g., friends, subscribed feeds)
 Collaborators:    Puzzle (interacts with)
                   Game (plays) 
                   Ratings (submits ratings)
