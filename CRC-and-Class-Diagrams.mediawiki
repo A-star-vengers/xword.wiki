@@ -66,10 +66,9 @@ Collaborators:    Board (built atop)
 ===Card 7===
 <pre>
 Class:            Question 
-Responsibilities: (Hint, Answer)
-                  Difficulty
-                  Tags
-                  Submitter
+Responsibilities: Represent (Hint, Answer)
+                  Be contained in puzzle
+                  Store question metadata (e.g. theme)
 Collaborators:    Board (component of)
                   User (submitter)
 </pre>
