@@ -63,3 +63,6 @@ Responsibilities: Represent (Hint, Answer)
 Collaborators:    Puzzle (component of)
                   User (submitter)
 </pre>
+
+==Class Diagrams==
+
