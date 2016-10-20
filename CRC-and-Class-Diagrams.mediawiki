@@ -66,3 +66,6 @@ Collaborators:    Puzzle (component of)
 
 ==Class Diagrams==
 
+===Class Diagram Without Relations===
+
+===Class Diagram with Relations===
