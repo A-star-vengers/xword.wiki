@@ -68,4 +68,8 @@ Collaborators:    Puzzle (component of)
 
 ===Class Diagram Without Relations===
 
+[https://github.com/A-star-vengers/xword/blob/master/class_diagrams/ClassDiagramNoRelations.pdf]
+
 ===Class Diagram with Relations===
+
+[https://github.com/A-star-vengers/xword/blob/master/class_diagrams/ClassDiagramv2.png]
