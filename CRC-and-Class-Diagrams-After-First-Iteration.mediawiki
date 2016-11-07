@@ -16,6 +16,7 @@ Responsibilities: Plays Game
                   Submits Puzzles
                   Submits Questions
 Collaborators:    Puzzle (interacts with)
+                  Question (submits)
                   Game (plays) 
 </pre>
 
