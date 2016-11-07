@@ -1,0 +1,41 @@
+==CRC Cards==
+
+===Card 1: Puzzle===
+<pre>
+Class:            Puzzle (board augmented with rating, ranking, others) 
+Responsibilities: Be rated
+                  Be played
+Collaborators:    User (author)
+                  Question (contains)
+</pre>
+
+===Card 4: User===
+<pre>
+Class:            User 
+Responsibilities: Plays Game
+                  Submits Puzzles
+                  Submits Questions
+Collaborators:    Puzzle (interacts with)
+                  Game (plays) 
+</pre>
+
+===Card 5: Game===
+<pre>
+Class:            Game
+Responsibility:   Be played
+                  Hold and update game state (timer, what has been completed, etc.)
+Collaborators:    Puzzle (built atop)
+                  User (main interaction of app)
+</pre>
+
+===Card 6: Question===
+<pre>
+Class:            Question 
+Responsibilities: Represent (Hint, Answer)
+                  Be contained in puzzle
+                  Store question metadata (e.g. theme)
+Collaborators:    Puzzle (component of)
+                  User (submitter)
+</pre>
+
+==Class Diagrams==
