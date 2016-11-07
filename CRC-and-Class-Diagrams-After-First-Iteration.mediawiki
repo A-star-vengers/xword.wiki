@@ -9,7 +9,7 @@ Collaborators:    User (author)
                   Question (contains)
 </pre>
 
-===Card 4: User===
+===Card 2: User===
 <pre>
 Class:            User 
 Responsibilities: Plays Game
@@ -19,7 +19,7 @@ Collaborators:    Puzzle (interacts with)
                   Game (plays) 
 </pre>
 
-===Card 5: Game===
+===Card 3: Game===
 <pre>
 Class:            Game
 Responsibility:   Be played
@@ -28,7 +28,7 @@ Collaborators:    Puzzle (built atop)
                   User (main interaction of app)
 </pre>
 
-===Card 6: Question===
+===Card 4: Question===
 <pre>
 Class:            Question 
 Responsibilities: Represent (Hint, Answer)
