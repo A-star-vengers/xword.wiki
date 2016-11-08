@@ -27,6 +27,11 @@ When a user does not supply one or both login fields, the application should red
 
 When a user supplies an incorrect username or password, the application should redirect to the login page.
 
+## Logging in with a username that has not been registered
+`LoginTest.test_non_existent_user`
+
+When a user supplies a username that has not been registered, the application should redirect to the login page.
+
 # Endpoints that require logging in
 
 ## Logged-in user attempts to view page
