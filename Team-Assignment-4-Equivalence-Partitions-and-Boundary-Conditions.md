@@ -10,6 +10,17 @@ When a user tries to add a new hint/answer pair to the database, it should succe
 
 When a user tries to add a new hint/answer pair to the database, the application should show an error message if that pair already exists. The test for this is to repeat the operation from the previous equivalence partition.
 
+## When creating, the answer only uses the characters A-Z.
+`SubmitHintAnswerPairTest.test_submit_pair`
+
+When a user submits a hint/answer pair that only uses the characters A-Z, it should succeed.
+
+## When creating, the answer uses a punctuation character.
+`SubmitHintAnswerPairTest.test_submit_quote`
+
+When a user submits a hint/answer pair in which the answer uses a character outside of A-Z (such as a quotation mark), the application should show an error message.
+
+
 # Registering a new user account
 
 ## Registering "as intended"
