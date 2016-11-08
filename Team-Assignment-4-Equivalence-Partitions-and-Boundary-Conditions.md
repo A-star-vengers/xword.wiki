@@ -14,11 +14,24 @@ When a user tries to add a new hint/answer pair to the database, the application
 `SubmitHintAnswerPairTest.test_submit_pair`
 
 When a user submits a hint/answer pair that only uses the characters A-Z, it should succeed.
+## Problematic boundaries
 
-## When creating, the answer uses a punctuation character.
+As of the end of [iteration one](https://trello.com/b/j1ojqHO0/xword-board) the entirety of the relevant stored state comes in the the stored answers, which subsequently comprise the actual crossword, and the user credentials.
+
+Let us partition the set of all UTF-8 strings along two dimensions: length and composition.
+
+
+
+Length is easy enough: strings longer than the dimension of the board can obviously not be placed, so test for and reject this condition. Similarly, although there is possibly an interpretation of length one strings, these are really not all that interesting, so we choose to disallow them: that is, we test for and reject them. So: words of length 1, 2, and 26 seem like an equivalence partition in this dimension. 
+
+For composition: our crossword puzzle only supports inputs of A through Z, and although it is neither conceptually nor technologically difficult to relax this restriction, it seems not very worthwhile to do so. An equivalence partition thus appears to be a well-formed word like 'WORD', one in lower case (which we will minimally support by casting to upper case, we are never that clear on casing), and a few different types of characters that are not in[A-Za-z]. 
+
+
+
+## When creating, the answer uses a character that is not in [A-Za-z].
 `SubmitHintAnswerPairTest.test_submit_quote`
 
-When a user submits a hint/answer pair in which the answer uses a character outside of A-Z (such as a quotation mark), the application should show an error message.
+When a user submits a hint/answer pair in which the answer uses a character outside of A-Z (such as a quotation mark, a letter like ū, or a character like 的場), the application should show an error message.
 
 
 # Registering a new user account
