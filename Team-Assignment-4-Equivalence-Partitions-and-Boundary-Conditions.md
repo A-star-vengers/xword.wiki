@@ -10,6 +10,28 @@ When a user tries to add a new hint/answer pair to the database, it should succe
 
 When a user tries to add a new hint/answer pair to the database, the application should show an error message if that pair already exists. The test for this is to repeat the operation from the previous equivalence partition.
 
+# Registering a new user account
+
+## Registering "as intended"
+`RegisterTest.test_register`
+
+When a user supplies a new username, a password, and confirms that password, the application should create a new account with those details.
+
+## Registering with an empty field
+`LoginTest.test_empty_register`
+
+When a user does not supply any of the registration fields, the application should redirect to the registration page.
+
+## Registering with different values for password and password confirmation
+`LoginTest.test_invalid_confirm`
+
+When a user supplies different values for the password and password confirmation, the application should redirect to the registration page.
+
+## Registering a username that already exists
+`LoginTest.test_already_registered`
+
+When a user supplies a username for an existing account, the application should redirect to the registration page.
+
 # Logging in
 
 ## Logging in with a valid username and password
