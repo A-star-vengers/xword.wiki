@@ -13,7 +13,7 @@ For composition: our crossword puzzle only supports inputs of A through Z, and a
 
 
 
-# Hint/Answer pairs
+# Hint/Answer pairs (all cases apply to overall puzzle as well)
 
 ## When creating, pair does not already exist
 `FlaskTestCase.test_hint_answer_already_exists` (1st half)
