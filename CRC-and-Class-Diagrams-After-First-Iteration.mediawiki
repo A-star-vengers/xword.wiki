@@ -45,3 +45,4 @@ No YAGNI yet, but the rating and rankings classes are put off until iteration #2
 
 
 ==Class Diagrams==
+[https://github.com/A-star-vengers/xword/blob/master/class_diagrams/ClassDiagramv3.png]
