@@ -96,9 +96,9 @@ When a user supplies a username that has not been registered, the application sh
 # Endpoints that require logging in
 
 ## Logged-in user attempts to view page
-`TODO`
+`PlayPuzzleTest.test_no_puzzle`
 
-TODO
+When a user has logged in, the application should allow them access to pages that require logging in.
 
 ## Not-logged-in user attempts to view page
 `LoginTest.test_login_required`
