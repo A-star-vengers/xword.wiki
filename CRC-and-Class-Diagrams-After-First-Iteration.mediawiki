@@ -3,7 +3,7 @@
 ===Card 1: Puzzle===
 <pre>
 Class:            Puzzle (board augmented with rating, ranking, others) 
-Responsibilities: Be rated
+Responsibilities: **Be rated (Overflow to next iteration)**
                   Be played
 Collaborators:    User (author)
                   Question (contains)
@@ -34,9 +34,14 @@ Collaborators:    Puzzle (built atop)
 Class:            Question 
 Responsibilities: Represent (Hint, Answer)
                   Be contained in puzzle
-                  Store question metadata (e.g. theme)
+                  **Store question metadata (e.g. theme) (Overflow to next iteration) **
 Collaborators:    Puzzle (component of)
-                  User (submitter)
+                  **User (submitter) (tagging submitting user is put off to the next iteration [along with other metadata, see above]) **
+
 </pre>
+
+
+No YAGNI yet, but the rating and rankings classes are put off until iteration #2.
+
 
 ==Class Diagrams==
