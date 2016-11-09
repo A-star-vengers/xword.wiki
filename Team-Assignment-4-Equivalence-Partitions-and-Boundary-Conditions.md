@@ -32,8 +32,21 @@ When a user submits a hint/answer pair that only uses the characters A-Z, it sho
 
 ## When creating, the answer uses a character that is not in [A-Za-z].
 `SubmitHintAnswerPairTest.test_submit_quote`
+`SubmitHintAnswerPairTest.test_submit_numbers`
+`SubmitHintAnswerPairTest.test_submit_dash`
+`SubmitHintAnswerPairTest.test_submit_spaces`
 
 When a user submits a hint/answer pair in which the answer uses a character outside of A-Z (such as a quotation mark, a letter like ū, or a character like 的場), the application should show an error message.
+
+## When creating, the answer is empty.
+`SubmitHintAnswerPairTest.test_submit_empty`
+
+When a user submits a hint/answer pair in which the answer is empty (`''`), the application should show an error message.
+
+## When creating, the answer is too long.
+`SubmitHintAnswerPairTest.test_submit_long`
+
+When a user submits a hint/answer pair in which the answer is longer than 25 characters, the application should show an error message.
 
 
 # Registering a new user account
