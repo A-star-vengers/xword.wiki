@@ -49,6 +49,20 @@ When a user submits a hint/answer pair in which the answer is empty (`''`), the 
 When a user submits a hint/answer pair in which the answer is longer than 25 characters, the application should show an error message.
 
 
+# Crossword puzzle creation
+
+## Correct puzzle
+`PlayPuzzleTest.test_with_puzzle`
+
+A list of answers is correctly placed.
+
+## Incorrect puzzle
+`PlayPuzzleTest.test_create_disjoint_answers`
+
+A list of answers that cannot form a spatially coherent crossword puzzle results in an error.
+
+
+
 # Registering a new user account
 
 ## Registering "as intended"
