@@ -9,7 +9,7 @@ The first is logic which should be tested, but which we have not (yet) done: Obv
 
 The second is logic which should be removed, because it is obsolete. For these, the right thing to do would be to carefully excise the logic. Again, I judge these to be mostly low-risk, for example checking cases which (hopefully) can no longer occur due to subsequent changes. I am afraid that we built up a bit of technical debt in making last-minute changes to the code for previous assignments.
 
-Lastly, some logic is not exercised by our unit tests, but is exercised elsewhere (for example blackbox method such as a human usage or Selenium-style automated client-side input testing), or is meant to future-proof the code. For an example of the latter, consider (https://github.com/A-star-vengers/xword/blob/master/tests/test_views.py#L838)
+Lastly, some logic is not exercised by our unit tests, but is exercised elsewhere (for example, in "black box" method such as a human usage or Selenium-style automated client-side input testing), or is meant to future-proof the code. For an example of the latter, consider (https://github.com/A-star-vengers/xword/blob/master/tests/test_views.py#L838)
 
     texists = Theme.query.filter_by(theme=pair["theme"]).first() 
     if texists:
