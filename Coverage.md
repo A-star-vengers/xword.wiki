@@ -1,10 +1,10 @@
 
-We also learned about a slightly annoying feature: Selenium-style automated client-side input testing does not well lend itself to coverage metrics, but I guess that's because it is not really whitebox testing. 
+The status of our code (statement) coverage can be seen at https://coveralls.io/builds/9072635. We have also begun to look at branch coverage using nose, but unfortunately coveralls.io does not appear to support this metric, so we have to settle for less swanky terminal output (which can be seen in the build logs, at https://travis-ci.org/A-star-vengers/xword). As of the time of this writing, statement coverage was around 91% and our branch coverage was a bit less satisfactory, we have 24 branches in total in our main 'views.py' that are not covered. Using this information, however, we were able to increase our coverage further from an average coverage percentage of 89.447% to 90.818%. The biggest impact was in app/views.py where we increased coverage from 84.04% to 87.96%. We had some edge cases that we did not have tested in our test suite such as mismatching post parameters to the submit_pairs page. Adding tests to account for these edge cases increased coverage.
 
-
-The code 'crossword.py' should really be thought about more like a library function, as it was taken from 
-
-We tried to up the code coverage in our tests, but were less concerned with this. For example, in the lines
+Why is it still not 100%? Quantitatively, the culprit is 'views.py', which should perhaps not be surprising, as it contains the overwhelming majority of the application logic. The reason for the incomplete coverage can, I think, be understood in three main groups:
+  (1) Logic which should be tested, but which we have not (yet) done: Obvious enough, we did not have enough time. For these the best action would be to write the needed test cases, though as one might hope, empirically these are a lot of corner cases which are pretty simple: checking zero-length words or too-long strings, e.g. (so they are fairly "low risk"). 
+  (2) Logic which should be removed, because it is obsolete. For these, the right thing to do would be to carefully excise the logic. Again, I judge these to be mostly low-risk, for example checking cases which (hopefully) can no longer occur due to subsequent changes. I am afraid that we built up a bit of technical debt in making last-minute changes to the code for previous assignments.
+  (3) Lastly, some logic is not exercised by our unit tests, but is exercised elsewhere (for example blackbox method such as a human usage or Selenium-style automated client-side input testing), or is meant to future-proof the code. For an example of the latter, consider (https://github.com/A-star-vengers/xword/blob/master/tests/test_views.py#L838)
 
     texists = Theme.query.filter_by(theme=pair["theme"]).first()
     
@@ -17,13 +17,16 @@ We tried to up the code coverage in our tests, but were less concerned with this
     
         tid = theme.tid 
 
-
-
 the 'if texists:' branch is (currently) exercised, but that does not mean that it should be exercised or else removed. This logic is necessary to make this test independent to the addition of another test which may interact with it. 
 
 
-As well, if a 
 
-We also learned about a slightly annoying feature: Selenium-style automated client-side input testing does not well lend itself to coverage metrics, but I guess that's because it is not really whitebox testing. 
+
+The other major contributor is 'crossword.py', which despite appearances is more of a library function than our code: . 
+
+
+
+
+
 
 
